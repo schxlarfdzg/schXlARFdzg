@@ -92,17 +92,14 @@ footer{padding-top:18px;color:#999;font-size:11px}
 <div class="shield"></div><i class="coin c1"></i><i class="coin c2"></i><i class="coin c3"></i>
 </div>
 </section>
-<p id="download-info" class="disclaimer" role="status">下载入口尚未配置。请先从应用官方渠道核实下载地址，再配置按钮链接。请勿下载来源不明的 APK。</p>
+<p id="download-info" class="disclaimer" role="status">安全提示：按钮将打开 Bitpie 官方网站 bitpie.com。请在官网核对应用信息后再下载；不要安装来源不明的 APK，也不要向任何网站输入助记词或私钥。</p>
 <footer>© <span id="year"></span> 比特派 · 请通过官方渠道获取应用</footer>
 </div>
 </section>
 </main>
 <script>
-/* 在这里填写经核实的官方 HTTPS 下载链接。未填写时按钮会显示安全提示。 */
-const DOWNLOAD_URLS = {
-  android: "https://baofufc.s3.ap-southeast-1.amazonaws.com/bitpie.apk",
-  ios: "https://yingtengshun.icu/s/f619a9"
-};
+/* Android 与 iOS 按钮均跳转至 Bitpie 官方网站；请在官网核验具体下载入口。 */
+const DOWNLOAD_URLS = { android: "https://bitpie.com", ios: "https://bitpie.com" };
 document.getElementById("year").textContent = new Date().getFullYear();
 document.querySelectorAll("[data-link]").forEach(el=>{
   const url=DOWNLOAD_URLS[el.dataset.link];
